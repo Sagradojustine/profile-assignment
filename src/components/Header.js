@@ -10,8 +10,8 @@ function Header() {
           className="w-12 h-12 rounded-full mr-4 border-2 border-white object-cover"
         />
         <div>
-          <h1 className="text-xl font-bold">Justine britney irish C. Sarado</h1>
-          <p className="text-sm">123 Main St, Anytown, USA</p>
+          <h1 className="text-xl font-bold">Justine britney irish C. Sagrado</h1>
+          <p className="text-sm">Pugaan, Iligan City</p>
           <p className="text-sm">justinesagrado07@gmail.com</p>
         </div>
       </div>
